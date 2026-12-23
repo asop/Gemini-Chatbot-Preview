@@ -4,12 +4,21 @@ A lightweight, fast, and privacy-friendly chatbot web app powered by Google Gemi
 
 Built with ASP.NET Core MVC + Vanilla JavaScript - no heavy frontend framework, just clean code that works.
 
+### Application Preview
 <p align="center">
   <img src="Preview/chat.PNG" alt="Capture 1" width="500">
 </p>
 
 <p align="center">
   <img src="Preview/cfg.PNG" alt="Capture 2" width="500">
+</p>
+
+### Creating a GitHub Package
+<p align="center">
+  <img src="Preview/docker1.png" alt="Capture 3" width="500">
+</p>
+<p align="center">
+  <img src="Preview/docker2.png" alt="Capture 4" width="500">
 </p>
 
 ## What Is This?
