@@ -1,5 +1,8 @@
 # Gemini-Chatbot
 
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=.net&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=.net&logoColor=white)
+
 A lightweight, fast, and privacy-friendly chatbot web app powered by Google Gemini API.
 
 Built with ASP.NET Core MVC + Vanilla JavaScript - no heavy frontend framework, just clean code that works.
